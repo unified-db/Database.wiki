@@ -1,0 +1,1 @@
+h2. The wiki is moved to "our issues repository":https://github.com/cmangos/issues/wiki
